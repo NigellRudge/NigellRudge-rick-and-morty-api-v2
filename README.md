@@ -1,19 +1,46 @@
-## Rick And Morty Api
+# 🛸 Rick & Morty Explorer
 
-A simple web application to fetch and show information about The Most Epic show ever animated **Wubba lubba dub-dub!!!**
+Explore the multiverse with this sleek web application built to browse episodes and characters from the iconic animated series **Rick and Morty**. **Wubba lubba dub-dub!**
 
-The following technologies were used:
-- [NextJS](https://nextjs.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [DaisyUI](https://daisyui.com/)
-- [The Rick And morty Api](https://rickandmortyapi.com/)
-- [The Movie Database Api](https://www.themoviedb.org/)
+## 🚀 Features
 
-Visit a demo of this application [here](https://6a0b9c411f8f400008acc71f--rick-and-morty-api-test-dharma.netlify.app)
+* 📺 Browse all episodes from the series
+* 👽 Discover detailed character information
+* ⚡ Fast, responsive UI powered by modern frontend tools
+* 🎨 Clean and playful design using DaisyUI components
 
-#### To start the application use the following commands:
+---
+
+## 🧰 Tech Stack
+
+This project is built using:
+
+* Next.js – React framework for server-side rendering and performance
+* Tailwind CSS – Utility-first styling
+* DaisyUI – Prebuilt UI components
+* Rick and Morty API – Source of episode & character data
+* The Movie Database API – Additional media data
+
+---
+
+## 🌐 Live Demo
+
+Check out the app in action:
+👉 [https://6a0b9c411f8f400008acc71f--rick-and-morty-api-test-dharma.netlify.app](https://6a0b9c411f8f400008acc71f--rick-and-morty-api-test-dharma.netlify.app)
+
+---
+
+## 🛠️ Getting Started
+
+To run the application locally:
 
 ```bash
 pnpm build && pnpm start
-
 ```
+
+---
+
+## 📌 Notes
+
+This project is intended as a fun showcase of modern frontend development using APIs and component-driven design. Perfect for learning, experimenting, or just diving deeper into the Rick and Morty universe.
+
